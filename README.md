@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Formula 1 Race Results Dashboard
 
 DSCI 510 project by Lingfei Zhu. It fetches Formula 1 race results from a public API, cleans them with pandas, answers three questions with pandas and NumPy, and builds charts and an HTML report.
@@ -48,3 +49,14 @@ python main.py all [season]        # fetch -> process -> analysis -> report -> d
 - `results/report.html`: data overview, Q1–Q3 with auto-generated conclusions, tables and charts, and method notes. Open it in a browser.
 - `results/figures/`: 8 charts (driver and team points, points progression, gainers/losers, gain by grid group, grid vs finish scatter, correlation by season, finish by grid slot).
 - `results/tables/`: the tables behind the report, plus `data_quality.csv` from the processing checks.
+=======
+# F1-Dashboard
+Project for DSCI510
+
+## documents
+### python
+1. data_fetch.py
+2. data_process.py
+### data
+1. f1_results_2022_2026.csv
+>>>>>>> origin/main
