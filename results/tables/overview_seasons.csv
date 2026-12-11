@@ -1,0 +1,7 @@
+﻿season,scheduled_rounds,completed_rounds,result_rows,is_complete,label
+2021,22,22,440,True,2021
+2022,22,22,440,True,2022
+2023,22,22,440,True,2023
+2024,24,24,479,True,2024
+2025,24,24,479,True,2025
+2026,23,22,484,False,"2026 (in progress, 22/23 rounds)"

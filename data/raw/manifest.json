@@ -1,0 +1,122 @@
+{
+  "2021": {
+    "results": {
+      "url": "https://api.jolpi.ca/ergast/f1/2021/results.json",
+      "pages": 5,
+      "total": 440,
+      "fetched_at": "2026-12-02T00:51:24+00:00"
+    },
+    "sprint": {
+      "url": "https://api.jolpi.ca/ergast/f1/2021/sprint.json",
+      "pages": 1,
+      "total": 60,
+      "fetched_at": "2026-12-02T00:51:26+00:00"
+    },
+    "schedule": {
+      "url": "https://api.jolpi.ca/ergast/f1/2021/races.json",
+      "pages": 1,
+      "total": 22,
+      "fetched_at": "2026-12-02T00:51:28+00:00"
+    }
+  },
+  "2022": {
+    "results": {
+      "url": "https://api.jolpi.ca/ergast/f1/2022/results.json",
+      "pages": 5,
+      "total": 440,
+      "fetched_at": "2026-12-02T00:51:37+00:00"
+    },
+    "sprint": {
+      "url": "https://api.jolpi.ca/ergast/f1/2022/sprint.json",
+      "pages": 1,
+      "total": 60,
+      "fetched_at": "2026-12-02T00:51:39+00:00"
+    },
+    "schedule": {
+      "url": "https://api.jolpi.ca/ergast/f1/2022/races.json",
+      "pages": 1,
+      "total": 22,
+      "fetched_at": "2026-12-02T00:51:40+00:00"
+    }
+  },
+  "2023": {
+    "results": {
+      "url": "https://api.jolpi.ca/ergast/f1/2023/results.json",
+      "pages": 5,
+      "total": 440,
+      "fetched_at": "2026-12-02T00:51:50+00:00"
+    },
+    "sprint": {
+      "url": "https://api.jolpi.ca/ergast/f1/2023/sprint.json",
+      "pages": 2,
+      "total": 120,
+      "fetched_at": "2026-12-02T00:52:18+00:00"
+    },
+    "schedule": {
+      "url": "https://api.jolpi.ca/ergast/f1/2023/races.json",
+      "pages": 1,
+      "total": 22,
+      "fetched_at": "2026-12-02T00:52:20+00:00"
+    }
+  },
+  "2024": {
+    "results": {
+      "url": "https://api.jolpi.ca/ergast/f1/2024/results.json",
+      "pages": 5,
+      "total": 479,
+      "fetched_at": "2026-12-02T00:52:29+00:00"
+    },
+    "sprint": {
+      "url": "https://api.jolpi.ca/ergast/f1/2024/sprint.json",
+      "pages": 2,
+      "total": 120,
+      "fetched_at": "2026-12-02T00:52:32+00:00"
+    },
+    "schedule": {
+      "url": "https://api.jolpi.ca/ergast/f1/2024/races.json",
+      "pages": 1,
+      "total": 24,
+      "fetched_at": "2026-12-02T00:52:34+00:00"
+    }
+  },
+  "2025": {
+    "results": {
+      "url": "https://api.jolpi.ca/ergast/f1/2025/results.json",
+      "pages": 5,
+      "total": 479,
+      "fetched_at": "2026-12-02T00:52:43+00:00"
+    },
+    "sprint": {
+      "url": "https://api.jolpi.ca/ergast/f1/2025/sprint.json",
+      "pages": 2,
+      "total": 120,
+      "fetched_at": "2026-12-02T00:52:47+00:00"
+    },
+    "schedule": {
+      "url": "https://api.jolpi.ca/ergast/f1/2025/races.json",
+      "pages": 1,
+      "total": 24,
+      "fetched_at": "2026-12-02T00:52:49+00:00"
+    }
+  },
+  "2026": {
+    "results": {
+      "url": "https://api.jolpi.ca/ergast/f1/2026/results.json",
+      "pages": 5,
+      "total": 484,
+      "fetched_at": "2026-12-02T00:53:21+00:00"
+    },
+    "sprint": {
+      "url": "https://api.jolpi.ca/ergast/f1/2026/sprint.json",
+      "pages": 2,
+      "total": 132,
+      "fetched_at": "2026-12-02T00:53:25+00:00"
+    },
+    "schedule": {
+      "url": "https://api.jolpi.ca/ergast/f1/2026/races.json",
+      "pages": 1,
+      "total": 23,
+      "fetched_at": "2026-12-02T00:53:27+00:00"
+    }
+  }
+}
